@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI für dein Business | The Escape Theory</title>
+<meta name="description" content="Das KI-Social-Media-Studio und weitere KI-Tools, dazu Experten, die mit dir oder für dich umsetzen. Sichere dir dein kostenloses Gespräch.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16141F;--grau:#6b6880;--hell:#9a96ad;--lime:#D7F259;--bg:#ECEAF4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(90px)}
+body:before{width:520px;height:520px;background:#b9b0f2;top:-120px;right:-160px;opacity:.55}
+body:after{width:460px;height:460px;background:#e3f3a8;bottom:-160px;left:-140px;opacity:.45}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:18px auto 0;padding:12px 18px;background:rgba(255,255,255,.6);backdrop-filter:blur(12px);border-radius:16px}
+nav b{font-weight:800;letter-spacing:-.02em}
+nav a{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;background:#fff;padding:8px 14px;border-radius:10px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--grau);text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 20px}
+h1{font-weight:800;font-size:clamp(46px,8vw,96px);line-height:.95;letter-spacing:-.045em;text-transform:uppercase;margin:16px 0 22px}
+h1 .g,.gross .g{color:var(--hell)}
+h1 mark{background:var(--lime);color:var(--ink);border-radius:14px;padding:0 .12em;box-shadow:0 10px 30px rgba(190,220,60,.45)}
+.lead{font-size:19px;color:var(--grau);max-width:36em}
+.lead b{color:var(--ink)}
+.knopf{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:linear-gradient(180deg,#e4f77a,#cde94a);color:var(--ink);font-weight:800;font-size:18px;padding:18px 30px;border-radius:99px;text-decoration:none;box-shadow:0 14px 34px rgba(170,200,40,.45),inset 0 1px 0 rgba(255,255,255,.7)}
+.klein{font-size:14px;color:var(--grau);margin-top:10px}
+.foto{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:16% 50%;border-radius:28px;box-shadow:0 30px 70px rgba(80,60,170,.25)}
+.vertrauen{font-size:15px;color:var(--grau);margin-top:22px}
+section{padding:70px 0 10px}
+h2{font-weight:800;font-size:clamp(32px,5vw,54px);line-height:1.02;letter-spacing:-.04em;margin:12px 0 18px}
+h2 mark{background:linear-gradient(transparent 58%,var(--lime) 58%);color:inherit}
+.gross{font-weight:800;font-size:clamp(40px,7vw,80px);line-height:.98;letter-spacing:-.045em;text-transform:uppercase;margin:12px 0 20px}
+.studio{background:var(--ink);color:#fff;border-radius:36px;padding:44px 32px;margin-top:70px;position:relative;overflow:hidden}
+.studio:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#7d6ff0;filter:blur(110px);opacity:.45;top:-140px;right:-120px}
+.studio .eyebrow{color:var(--lime)}
+.studio .gross .g{color:#7f7a96}
+.studio .lead{color:#c9c5da}
+.studio .lead b{color:#fff}
+.bilder{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.bilder img{width:100%;border-radius:20px;display:block}
+.funktionen{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative}
+.funktionen div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:20px}
+.funktionen b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:4px}
+.funktionen b:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lime);margin-right:10px;vertical-align:2px}
+.funktionen span{color:#c9c5da;font-size:16px}
+.zitate{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.zitate span{background:#fff;color:var(--ink);border-radius:18px;padding:10px 16px;font-weight:600;font-size:15px}
+.zitate span:nth-child(2n){background:var(--lime)}
+.raster{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.karte{background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);border-radius:24px;padding:24px;box-shadow:0 10px 30px rgba(80,60,170,.07)}
+.karte .nr{font-weight:700;font-size:13px;color:var(--hell);letter-spacing:.1em}
+.karte h3{font-weight:800;font-size:21px;letter-spacing:-.025em;margin:10px 0 6px;line-height:1.15}
+.karte p{color:var(--grau);font-size:16px}
+.wege{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.weg{background:rgba(255,255,255,.75);border-radius:26px;padding:26px;border:1px solid #fff}
+.weg.mitte{background:var(--ink);color:#fff}.weg.mitte p,.weg.mitte li{color:#c9c5da}
+.weg .tag{display:inline-block;background:var(--lime);color:var(--ink);font-weight:800;font-size:12px;letter-spacing:.1em;border-radius:99px;padding:4px 11px}
+.weg h3{font-weight:800;font-size:24px;letter-spacing:-.03em;margin:12px 0 4px}
+.weg p{color:var(--grau);margin-bottom:12px}
+.weg ul{list-style:none;display:grid;gap:6px}
+.weg li{color:var(--grau);padding-left:22px;position:relative}
+.weg li:before{content:"✓";position:absolute;left:0;color:#8fb51f;font-weight:800}
+.weg.mitte li:before{color:var(--lime)}
+.extra{margin-top:16px;background:rgba(255,255,255,.6);border-radius:20px;padding:18px 22px;color:var(--grau)}
+.extra b{color:var(--ink)}
+.schritte{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.schritte div{background:rgba(255,255,255,.7);border-radius:24px;padding:24px}
+.schritte div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:800;margin-bottom:14px}
+.schritte b{display:block;font-size:19px;letter-spacing:-.02em;margin-bottom:4px}
+.schritte span{color:var(--grau)}
+.schluss{text-align:center;padding:90px 0 40px}
+footer{text-align:center;font-size:13px;color:var(--grau);padding:30px 0 50px}
+footer a{color:var(--grau)}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:36px}.foto{aspect-ratio:16/11;object-position:center}.raster,.schritte,.wege,.funktionen{grid-template-columns:1fr}.bilder{grid-template-columns:1fr 1fr}.bilder img:last-child{display:none}.studio{padding:34px 20px;border-radius:28px}.knopf{font-size:16px;padding:17px 24px;white-space:nowrap}}
+</style>
+</head>
+<body>
+<nav><b>the escape theory</b><a href="#termin">Gespräch sichern</a></nav>
+<div class="w">
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">KI im Business</div>
+      <h1><span class="g">Lass die</span> <mark>KI</mark> <span class="g">für dich</span> mitarbeiten.</h1>
+      <p class="lead">Ein KI-Social-Media-Studio, das dir ein ganzes Team ersetzt, KI-Tools für Landingpage, Texte und Technik, und Experten, die mit dir oder für dich umsetzen. <b>Ganz wie du es brauchst.</b></p>
+      <a class="knopf" href="https://app.iclosed.io/e/the-escape-theory/strategie-session?ref=ANNSIE1281">Kostenloses Gespräch sichern →</a>
+      <p class="klein">kostenlos &amp; unverbindlich</p>
+      <p class="vertrauen">Seit 2016 im Online-Business, mit einer Community von 190.000 Menschen.</p>
+    </div>
+    <img class="foto" src="anne-podcast.jpg" alt="Am Podcast-Mikrofon: eine Tonspur wird von der KI in Clips geschnitten">
+  </div>
+
+  <div class="studio">
+    <div class="eyebrow">Das KI-Social-Media-Studio</div>
+    <div class="gross"><span class="g">Texterin, Cutterin, Grafikerin?</span><br>Jetzt hast du dein Studio.</div>
+    <p class="lead">Wofür du bisher ein ganzes Team gebraucht hättest, macht dein Studio. <b>Du lieferst Rohmaterial und Ideen, das Studio macht daraus fertigen Content.</b></p>
+    <div class="bilder">
+      <img src="studio-05.jpg" alt="Schnitt-Studio: Das Video von eben ist schon geschnitten">
+      <img src="studio-06.jpg" alt="Schreibtisch: bis zu 60 Skripte pro Woche">
+      <img src="studio-08.jpg" alt="Recycling: Was gut lief, kommt wieder">
+    </div>
+    <div class="funktionen">
+      <div><b>Schnitt</b><span>Rohmaterial rein, Pausen und Versprecher raus, Untertitel und Hook drauf.</span></div>
+      <div><b>NEU: Podcast zu Clips</b><span>Podcast, Gruppencall oder Kundentermin hochladen, die KI schneidet die starken Stellen vor.</span></div>
+      <div><b>Bis zu 60 Skripte pro Woche</b><span>Sortiert nach deinen Content-Säulen, jeden Sonntag neu.</span></div>
+      <div><b>Recycling</b><span>Dein Studio findet deine Beiträge, die outperformed haben, und macht neue Content Pieces daraus.</span></div>
+      <div><b>Karussells in deiner Marke</b><span>Seite für Seite in deiner Stimme.</span></div>
+      <div><b>B-Roll &amp; Voice-Over</b><span>Aus Alltags-Clips werden Hook-Videos, und zum eingesprochenen Skript legt das Studio die Bilder selbst.</span></div>
+      <div><b>Content-Plan</b><span>Alles eingeplant und automatisiert gepostet.</span></div>
+      <div><b>Markt-Radar &amp; Lern-Loop</b><span>Das Studio lernt aus deinen eigenen Zahlen.</span></div>
+    </div>
+    <div class="zitate"><span>„Das ist grad wie Weihnachten.“</span><span>„Ich bin total baff.“</span><span>„Ich werd nie wieder arbeiten, nur noch vor diesem Studio sitzen.“</span><span>„Der Wahnsinn!!!!!“</span></div>
+    <p class="klein" style="color:#9a96ad">Aus dem Chat des Live-Calls, in dem wir das Studio übergeben haben.</p>
+  </div>
+
+  <section>
+    <div class="eyebrow">Der AI-Funnel-Hub</div>
+    <h2>Noch mehr KI für <mark>dein ganzes Business</mark>.</h2>
+    <div class="raster">
+      <div class="karte"><div class="nr">KI-TOOL</div><h3>KI-Landingpage-Builder</h3><p>Deine Seite fürs Angebot, ohne Agentur und ohne Technik-Chaos.</p></div>
+      <div class="karte"><div class="nr">KI-TOOL</div><h3>Alle KI-Prompts</h3><p>Für Content, Angebot und Verkauf, sofort einsetzbar.</p></div>
+      <div class="karte"><div class="nr">TOOL</div><h3>Liquiditätsrechner</h3><p>Du siehst, was am Monatsende übrig bleibt.</p></div>
+      <div class="karte"><div class="nr">LIVE</div><h3>KI-Breakfasts</h3><p>Neue KI-Werkzeuge, live gezeigt und gemeinsam ausprobiert.</p></div>
+      <div class="karte"><div class="nr">LIVE</div><h3>Technik, Tools &amp; Automations</h3><p>Der Call, in dem wir deine Abläufe automatisieren.</p></div>
+      <div class="karte"><div class="nr">LIVE</div><h3>Jeden Werktag Experten</h3><p>Ads, Sales, Branding, Mindset und KI, alle mit derselben Sprache.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Und Menschen an deiner Seite</div>
+    <h2>Selbst machen oder <mark>machen lassen</mark>.</h2>
+    <p class="lead">Tools allein bauen kein Business. Du entscheidest, wie viel du selbst machst und wie viel unsere Experten für dich umsetzen.</p>
+    <div class="wege">
+      <div class="weg"><span class="tag">BEGLEITUNG</span><h3>Business-Begleitung</h3><p>Dein Businessbegleiter gibt dir den roten Faden.</p><ul><li>Individuelle Strategie</li><li>Klarheit für jeden nächsten Schritt</li><li>Bleibt, bis dein System läuft</li></ul></div>
+      <div class="weg mitte"><span class="tag">DONE WITH YOU</span><h3>Wir machen es mit dir</h3><p>Du baust, wir führen, du entscheidest.</p><ul><li>Strategie &amp; Automationen</li><li>Wöchentliche 1:1-Begleitung</li><li>100 % individuell</li></ul></div>
+      <div class="weg"><span class="tag">DONE FOR YOU</span><h3>Wir machen es für dich</h3><p>Unsere Experten setzen alles für dich um.</p><ul><li>Strategie, Copy, Technik &amp; E-Mails</li><li>Experten-Team je nach Anforderung</li><li>Du bringst nur deine Expertise ein</li></ul></div>
+    </div>
+    <div class="extra"><b>Ganz wie du es brauchst:</b> Du kannst jederzeit wechseln, vom Selbermachen mit Studio und Tools bis dahin, dass unsere Experten alles für dich umsetzen.</div>
+  </section>
+
+  <section id="termin">
+    <div class="eyebrow">So geht's weiter</div>
+    <h2>Erst reden, dann entscheiden.</h2>
+    <div class="schritte">
+      <div><b>Termin sichern</b><span>Wähl dir einen Termin, der dir passt.</span></div>
+      <div><b>Gemeinsam draufschauen</b><span>Wo stehst du, und wo nehmen dir KI und Experten am meisten ab?</span></div>
+      <div><b>Du entscheidest</b><span>Ohne Druck. Passt es, sprechen wir über die Zusammenarbeit.</span></div>
+    </div>
+  </section>
+
+  <div class="schluss">
+    <div class="gross"><span class="g">Weniger</span> selbst machen.<br><span class="g">Mehr</span> Business.</div>
+    <a class="knopf" href="https://app.iclosed.io/e/the-escape-theory/strategie-session?ref=ANNSIE1281">Kostenloses Gespräch sichern →</a>
+    <p class="klein">kostenlos &amp; unverbindlich</p>
+  </div>
+</div>
+<footer>© The Escape Theory · <a href="https://www.lovelifepassport.com/rechtliches/impressum">Impressum</a> · <a href="https://www.lovelifepassport.com/rechtliches/datenschutzerklarung">Datenschutz</a></footer>
+</body>
+</html>
